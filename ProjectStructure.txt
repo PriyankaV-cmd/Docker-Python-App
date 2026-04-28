@@ -1,0 +1,11 @@
+
+#Project Structure
+
+food-vlogger-app/
+│
+├── app.py
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+├── test_app.py
+└── ci.yml
